@@ -9,7 +9,7 @@
 
 ---
 
-Je suis étudiante en **Master 2 Intelligence Artificielle** à l’Université Claude Bernard Lyon 1.  
+Étudiante en **Master 2 Intelligence Artificielle** à l’Université Claude Bernard Lyon 1.  
 Intéressée par le **Machine Learning**, le **Deep Learning**, la **Computer Vision**, les **NLP** et l’**IA Explicable (XAI)**.
 
 
@@ -46,15 +46,6 @@ Petit pipeline RAG : ingestion, indexation, embeddings + retrieval.
 
 ### **Détection d’émotions (RNN)**
 Classification d’émotions textuelles avec un modèle séquentiel.  
-
----
-
-## Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=linda-chouati&show_icons=true&theme=gold" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=linda-chouati&layout=compact&theme=gold" height="160" />
-</p>
 
 ---
 
